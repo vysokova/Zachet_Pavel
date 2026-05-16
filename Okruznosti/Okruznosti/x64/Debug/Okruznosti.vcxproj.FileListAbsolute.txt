@@ -1,0 +1,3 @@
+C:\CProjects\Okruznosti\Okruznosti\x64\Debug\Okruznosti.vcxproj.AssemblyReference.cache
+C:\CProjects\Okruznosti\Okruznosti\x64\Debug\Okruznosti.Form1.resources
+C:\CProjects\Okruznosti\Okruznosti\x64\Debug\Okruznosti.vcxproj.GenerateResource.cache
